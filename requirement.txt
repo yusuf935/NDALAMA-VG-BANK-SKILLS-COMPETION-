@@ -1,0 +1,46 @@
+home page
+login page
+members page. create,edit, delete & deactivate
+shares page, create,edit and delete
+loans page, create,edit and delete
+sumary page
+
+
+-------------db
+user tb
+id
+username
+phone
+email
+password
+created at
+
+members tb
+id
+name
+national id
+phone
+
+shares tb
+id
+member id
+amount
+created at
+
+
+loans tb
+id
+member id
+amount
+created at
+
+
+
+
+
+
+
+
+
+
+
